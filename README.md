@@ -64,8 +64,10 @@ In src/App.jsx (or wherever you set up your chat logic), insert the Adsjoint ad 
 ```bash
   npm start
 ```
-AI replies are simulated—no LLM API key needed. Send `ADSJOINT_DEMO_TRAVEL` or
-`ADSJOINT_DEMO_GAME` to show a demo ad. Reload the page to reset ad limits.
+Demo ads appear when an **AI reply contains** `ADSJOINT_DEMO_TRAVEL` or
+`ADSJOINT_DEMO_GAME` (exact, case-sensitive markers), subject to ad limits.
+This demo simulates replies by repeating your message—no LLM API key needed.
+With a real AI, ask it to reply with one of these markers. Reload to reset ad limits.
 
 ### Minimal Usage Example
 ```js

@@ -57,7 +57,7 @@ export default function App() {
   return (
     <div style={{ padding: 24, maxWidth: 600, margin: "0 auto" }}>
       <h2>💬 LLM Chat + Adsjoint SDK Demo</h2>
-      <p>To test an ad, send <code>ADSJOINT_DEMO_TRAVEL</code> or <code>ADSJOINT_DEMO_GAME</code>. Ordinary words do not trigger demo ads.</p>
+      <p>Demo ads appear when an AI reply contains <code>ADSJOINT_DEMO_TRAVEL</code> or <code>ADSJOINT_DEMO_GAME</code>, subject to ad limits. This demo repeats your message in its simulated AI reply.</p>
 
       <div
         style={{
