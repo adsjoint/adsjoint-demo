@@ -1,7 +1,7 @@
 # 💬 Adsjoint Demo
 
 A minimal demo showing how to integrate the **@adsjoint/sdk** into an LLM-based chat app.
-This demo uses SDK **1.1.0**, the latest published version, in test mode.
+This demo uses SDK **1.2.0**, the latest published version, in test mode.
 
 > 🧩 Adsjoint helps LLM apps monetize through context-aware ads — automatically placed in chat with smart delivery.
 
@@ -20,7 +20,7 @@ An early-stage research initiative exploring monetization infrastructure for LLM
 ### 🛠️ What you get today
 1. Demo ads for travel and games (test mode)
 2. Context-aware inline ads insertion
-3. Console-only demo event logging; no campaign budget is charged.
+3. Demo impression and click tracking, with no campaign budget charges.
 <br><br>
 ## 🚀 Quick Start
 ### 0️⃣ Get Access
@@ -54,7 +54,7 @@ initAdsjoint({
   publisherId: "01234567890"        // your publisher ID (string), provided by Adsjoint
 });
 ```
-💡 Use your assigned publisher name and ID. This demo runs in test mode; impression and click events are logged only in the browser console.
+💡 Use your assigned publisher name and ID. Demo impressions and clicks are reported to Adsjoint as demo events. No publisher API key is needed, and no campaign budget is charged.
 #### 3. Inline Ads Placement
 In src/App.jsx (or wherever you set up your chat logic), insert the Adsjoint ad component where your AI messages are displayed
 ```bash
@@ -64,10 +64,8 @@ In src/App.jsx (or wherever you set up your chat logic), insert the Adsjoint ad 
 ```bash
   npm start
 ```
-In this demo, AI replies are simulated; no LLM API key is needed. In test mode,
-send `ADSJOINT_DEMO_TRAVEL` or `ADSJOINT_DEMO_GAME` (exact, case-sensitive markers)
-to trigger a demo ad. Ordinary words such as "travel" and "game" do not trigger demo ads.
-Each demo category displays once per page session. To try both, send an ordinary message between the two markers to satisfy the message-gap limit. Reload the page to reset these limits.
+AI replies are simulated—no LLM API key needed. Send `ADSJOINT_DEMO_TRAVEL` or
+`ADSJOINT_DEMO_GAME` to show a demo ad. Reload the page to reset ad limits.
 
 ### Minimal Usage Example
 ```js
