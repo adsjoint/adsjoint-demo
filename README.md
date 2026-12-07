@@ -1,6 +1,7 @@
 # 💬 Adsjoint Demo
 
 A minimal demo showing how to integrate the **@adsjoint/sdk** into an LLM-based chat app.
+This demo uses SDK **1.1.0**, the latest published version, in test mode.
 
 > 🧩 Adsjoint helps LLM apps monetize through context-aware ads — automatically placed in chat with smart delivery.
 
@@ -19,7 +20,7 @@ An early-stage research initiative exploring monetization infrastructure for LLM
 ### 🛠️ What you get today
 1. Demo ads for travel and games (test mode)
 2. Context-aware inline ads insertion
-3. Production campaign event tracking (requires backend setup; test events are console-only).
+3. Console-only demo event logging; no campaign budget is charged.
 <br><br>
 ## 🚀 Quick Start
 ### 0️⃣ Get Access
@@ -49,11 +50,11 @@ In src/App.jsx (or wherever you set up your chat logic), initialize the Adsjoint
 ```bash
 initAdsjoint({
   publisherName: "demo_llm_app",    // unique name of your LLM app (e.g., "ChatGPT", "MyAwesomeBot")
-  mode: "test",                     // use "production" (or "prod") for real campaigns
+  mode: "test",                     // enable demo ads
   publisherId: "01234567890"        // your publisher ID (string), provided by Adsjoint
 });
 ```
-💡 These credentials identify your app to the Adsjoint platform and ensure impressions/clicks are properly tracked.
+💡 Use your assigned publisher name and ID. This demo runs in test mode; impression and click events are logged only in the browser console.
 #### 3. Inline Ads Placement
 In src/App.jsx (or wherever you set up your chat logic), insert the Adsjoint ad component where your AI messages are displayed
 ```bash
@@ -66,11 +67,7 @@ In src/App.jsx (or wherever you set up your chat logic), insert the Adsjoint ad 
 In this demo, AI replies are simulated; no LLM API key is needed. In test mode,
 send `ADSJOINT_DEMO_TRAVEL` or `ADSJOINT_DEMO_GAME` (exact, case-sensitive markers)
 to trigger a demo ad. Ordinary words such as "travel" and "game" do not trigger demo ads.
-Frequency limits still apply; reload the page to reset them.
-
-The SDK defaults to `mode: "production"` (`"prod"` also works). Production never
-shows demo ads and requires a configured campaign backend. Without backend setup
-or an eligible campaign, no ad is displayed. Test events do not consume campaign budgets.
+Each demo category displays once per page session. To try both, send an ordinary message between the two markers to satisfy the message-gap limit. Reload the page to reset these limits.
 
 ### Minimal Usage Example
 ```js
