@@ -1,7 +1,7 @@
 # 💬 Adsjoint Demo
 
 A minimal demo showing how to integrate the **@adsjoint/sdk** into an LLM-based chat app.
-This demo uses SDK **1.3.1**, the latest published version, in test mode.
+This demo uses the SDK in test mode.
 
 > 🧩 Adsjoint helps LLM apps monetize through context-aware ads — automatically placed in chat with smart delivery.
 
@@ -35,8 +35,6 @@ cd adsjoint-demo
 ```bash
 npm install @adsjoint/sdk
 ```
-If upgrading from GitHub Packages, remove the old `@adsjoint:registry` mapping from your `.npmrc`.
-
 #### 2. Initialization with Your Publisher Credentials
 In src/App.jsx (or wherever you set up your chat logic), initialize the Adsjoint SDK with your assigned credentials:
 ```bash
