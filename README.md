@@ -1,7 +1,7 @@
 # 💬 Adsjoint Demo
 
 A minimal demo showing how to integrate the **@adsjoint/sdk** into an LLM-based chat app.
-This demo uses SDK **1.3.0**, the latest published version, in test mode.
+This demo uses SDK **1.3.1**, the latest published version, in test mode.
 
 > 🧩 Adsjoint helps LLM apps monetize through context-aware ads — automatically placed in chat with smart delivery.
 
@@ -24,27 +24,19 @@ An early-stage research initiative exploring monetization infrastructure for LLM
 <br><br>
 ## 🚀 Quick Start
 ### 0️⃣ Get Access
-Contact **admin@adsjoint.ai** to request your publisher credentials and SDK package access. No separate Adsjoint API key is required.
+Contact **admin@adsjoint.ai** for your publisher name and ID for demo tracking. The SDK is publicly available on npm; no GitHub access or publisher API key is required for this demo.
 ### 1️⃣ Clone the Repo
 ```bash
 git clone https://github.com/adsjoint/adsjoint-demo.git
 cd adsjoint-demo
 ```
-### 2️⃣ Add Your .npmrc File
-Create a new .npmrc file and open it in your default text editor, paste the following content inside the file:
-```bash
-@adsjoint:registry=https://npm.pkg.github.com
-//npm.pkg.github.com/:_authToken=YOUR_GITHUB_TOKEN
-```
-🪪 Replace YOUR_GITHUB_TOKEN with your GitHub Personal Access Token (classic)
-(must include read:packages permission).
-This allows npm to authenticate with GitHub Packages and download the private SDK.
-### 3️⃣ SDK Integration
+### 2️⃣ SDK Integration
 #### 1. Installation
 ```bash
-npm login --registry=https://npm.pkg.github.com --scope=@adsjoint
 npm install @adsjoint/sdk
 ```
+If upgrading from GitHub Packages, remove the old `@adsjoint:registry` mapping from your `.npmrc`.
+
 #### 2. Initialization with Your Publisher Credentials
 In src/App.jsx (or wherever you set up your chat logic), initialize the Adsjoint SDK with your assigned credentials:
 ```bash
@@ -60,7 +52,7 @@ In src/App.jsx (or wherever you set up your chat logic), insert the Adsjoint ad 
 ```bash
 <InlineAdBanner message={msg} />
 ```
-### 4️⃣ Run
+### 3️⃣ Run
 ```bash
   npm start
 ```
