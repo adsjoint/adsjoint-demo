@@ -19,8 +19,8 @@ AI replies. For your real chat, render `InlineAdBanner` below completed AI repli
 only after initialization. The marker must be in the AI response, not just a user prompt.
 
 Demo impressions/clicks are recorded as demo events and never charge budgets.
-They include browser-generated user/session IDs, user agent, and full page URL;
-see the main README for tracking details. Never place private data in page URLs.
+They include browser-generated user/session IDs and user agent, but no page URL;
+see the main README for tracking details.
 
 Verified with a production build and Chrome on Next.js 16.5.1, React 19.2.0,
-and SDK 1.3.2. This does not test every Next.js version or application architecture.
+and SDK 1.3.3. This does not test every Next.js version or application architecture.

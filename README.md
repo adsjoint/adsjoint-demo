@@ -44,7 +44,7 @@ initAdsjoint({
   publisherId: "01234567890"        // your publisher ID (string), provided by Adsjoint
 });
 ```
-💡 Use your assigned publisher name and ID. Demo impressions are reported when an ad renders; clicks are reported when clicked. Events include browser-generated user/session IDs, the browser user agent, and the full page URL. No publisher API key is needed, and no campaign budget is charged.
+💡 Use your assigned publisher name and ID. Demo impressions are reported when an ad renders; clicks are reported when clicked. Events include browser-generated user/session IDs, the browser user agent (no page URL). No publisher API key is needed, and no campaign budget is charged.
 #### 3. Inline Ads Placement
 In src/App.jsx (or wherever you set up your chat logic), insert the Adsjoint ad component where your AI messages are displayed
 ```bash
