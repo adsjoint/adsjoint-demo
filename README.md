@@ -59,6 +59,8 @@ Demo ads appear when an **AI reply contains** `ADSJOINT_DEMO_TRAVEL` or
 This demo simulates replies by repeating your message—no LLM API key needed.
 With a real AI, ask it to reply with one of these markers. Reload to reset ad limits.
 
+For Next.js, see the [client-component example](examples/nextjs/README.md).
+
 ### Minimal Usage Example
 ```js
 import { initAdsjoint, initAdLogic, InlineAdBanner } from "@adsjoint/sdk";
