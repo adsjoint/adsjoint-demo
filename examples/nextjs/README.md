@@ -13,7 +13,14 @@ export default function Page() {
 }
 ```
 
-Use the name and ID assigned by Adsjoint. No publisher API key is required.
+`AdsjointDemo.jsx` explicitly sets test mode inside its `useEffect`:
+
+```js
+initAdsjoint({ publisherName, publisherId, mode: "test" });
+```
+
+You do not need to pass a mode prop to `<AdsjointDemo>`. Use the name and ID
+assigned by Adsjoint. No publisher API key is required.
 The component initializes the SDK in an effect, then permits simulated completed
 AI replies. For your real chat, render `InlineAdBanner` below completed AI replies
 only after initialization. The marker must be in the AI response, not just a user prompt.
